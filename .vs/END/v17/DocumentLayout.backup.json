@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity\\END\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|D:\\Unity\\END\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|d:\\unity\\end\\assets\\scripts\\segmentgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\segmentgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|D:\\Unity\\END\\assets\\scripts\\distancetracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\distancetracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|D:\\Unity\\END\\assets\\scripts\\masterinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\masterinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|D:\\Unity\\END\\assets\\scripts\\collectgem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\collectgem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|D:\\Unity\\END\\assets\\scripts\\stagecontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\stagecontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|D:\\Unity\\END\\assets\\scripts\\skyboxdaynightcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\skyboxdaynightcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Unity\\END\\Assets\\Scripts\\CollectCoin1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CollectCoin1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|D:\\Unity\\END\\assets\\scripts\\collisiondetect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\collisiondetect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|D:\\Unity\\END\\assets\\scripts\\loadtostage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\loadtostage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|D:\\Unity\\END\\assets\\scripts\\mainmenucontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mainmenucontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|D:\\Unity\\END\\assets\\scripts\\collectablerotate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ACD9938-0F63-06CE-A32C-A008F46EB9D8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\collectablerotate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SegmentGenerator.cs",
+              "DocumentMoniker": "D:\\Unity\\END\\Assets\\Scripts\\SegmentGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SegmentGenerator.cs",
+              "ToolTip": "D:\\Unity\\END\\Assets\\Scripts\\SegmentGenerator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SegmentGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T05:41:55.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DistanceTracker.cs",
+              "DocumentMoniker": "D:\\Unity\\END\\Assets\\Scripts\\DistanceTracker.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DistanceTracker.cs",
+              "ToolTip": "D:\\Unity\\END\\Assets\\Scripts\\DistanceTracker.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DistanceTracker.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwBsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T05:32:46.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SkyboxDayNightCycle.cs",
+              "DocumentMoniker": "D:\\Unity\\END\\Assets\\Scripts\\SkyboxDayNightCycle.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SkyboxDayNightCycle.cs",
+              "ToolTip": "D:\\Unity\\END\\Assets\\Scripts\\SkyboxDayNightCycle.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SkyboxDayNightCycle.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAYwLQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:37:33.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MasterInfo.cs",
+              "DocumentMoniker": "D:\\Unity\\END\\Assets\\Scripts\\MasterInfo.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MasterInfo.cs",
+              "ToolTip": "D:\\Unity\\END\\Assets\\Scripts\\MasterInfo.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MasterInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T03:54:23.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CollectGem.cs",
+              "DocumentMoniker": "D:\\Unity\\END\\Assets\\Scripts\\CollectGem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CollectGem.cs",
+              "ToolTip": "D:\\Unity\\END\\Assets\\Scripts\\CollectGem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CollectGem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T03:51:11.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CollectCoin1.cs",
+              "DocumentMoniker": "D:\\Unity\\END\\Assets\\Scripts\\CollectCoin1.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CollectCoin1.cs",
+              "ToolTip": "D:\\Unity\\END\\Assets\\Scripts\\CollectCoin1.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CollectCoin1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T03:50:23.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "D:\\Unity\\END\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
+              "ToolTip": "D:\\Unity\\END\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwEcAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T05:41:50.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StageControls.cs",
+              "DocumentMoniker": "D:\\Unity\\END\\Assets\\Scripts\\StageControls.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\StageControls.cs",
+              "ToolTip": "D:\\Unity\\END\\Assets\\Scripts\\StageControls.cs",
+              "RelativeToolTip": "Assets\\Scripts\\StageControls.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T05:14:14.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoadToStage.cs",
+              "DocumentMoniker": "D:\\Unity\\END\\Assets\\Scripts\\LoadToStage.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LoadToStage.cs",
+              "ToolTip": "D:\\Unity\\END\\Assets\\Scripts\\LoadToStage.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LoadToStage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T04:33:28.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CollectableRotate.cs",
+              "DocumentMoniker": "D:\\Unity\\END\\Assets\\Scripts\\CollectableRotate.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CollectableRotate.cs",
+              "ToolTip": "D:\\Unity\\END\\Assets\\Scripts\\CollectableRotate.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CollectableRotate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T16:33:04.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CollisionDetect.cs",
+              "DocumentMoniker": "D:\\Unity\\END\\Assets\\Scripts\\CollisionDetect.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CollisionDetect.cs",
+              "ToolTip": "D:\\Unity\\END\\Assets\\Scripts\\CollisionDetect.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CollisionDetect.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAwBkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T04:36:32.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainMenuControl.cs",
+              "DocumentMoniker": "D:\\Unity\\END\\Assets\\Scripts\\MainMenuControl.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MainMenuControl.cs",
+              "ToolTip": "D:\\Unity\\END\\Assets\\Scripts\\MainMenuControl.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MainMenuControl.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAiwDIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T04:30:55.348Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
